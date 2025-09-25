@@ -1,0 +1,6 @@
+24-09-25
+
+1. git 
+
+div is block level element .
+sapn is in horizontal scope
